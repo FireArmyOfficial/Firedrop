@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download the latest release
+    url: https://github.com/AliFireYT/Firedrop/releases/latest
+    about: Get Firedrop only from the official release page.
+  - name: Read support information
+    url: https://github.com/AliFireYT/Firedrop/blob/main/SUPPORT.md
+    about: Check troubleshooting and privacy guidance.
