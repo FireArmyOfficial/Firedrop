@@ -11,11 +11,11 @@ A clean home for the links you want to keep — built for Android.
   &nbsp;·&nbsp;
   <a href="README.fa.md">پارسی</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/AliFireYT/Firedrop/releases">All releases</a>
+  <a href="https://github.com/FireArmyOfficial/Firedrop/releases">All releases</a>
 </p>
 
 <p>
-  <a href="https://github.com/AliFireYT/Firedrop/releases/latest">
+  <a href="https://github.com/FireArmyOfficial/Firedrop/releases/latest">
     <img src="https://img.shields.io/badge/GET%20FIREDROP-Download%20for%20Android-ff6a1a?style=for-the-badge&logo=android&logoColor=white" alt="Download Firedrop for Android">
   </a>
 </p>
@@ -42,7 +42,7 @@ Firedrop is an Android space for collecting, organizing, and returning to useful
 
 Download the latest available Android build from the official release page.
 
-<a href="https://github.com/AliFireYT/Firedrop/releases/latest">
+<a href="https://github.com/FireArmyOfficial/Firedrop/releases/latest">
   <img src="https://img.shields.io/badge/Download-latest%20APK-ff6a1a?style=for-the-badge&logo=github&logoColor=white" alt="Download latest APK">
 </a>
 
@@ -65,7 +65,7 @@ Firedrop is distributed as an Android APK. Your device must support one of the A
 <details open>
 <summary><strong>Android installation guide</strong></summary>
 
-1. Open the [latest release](https://github.com/AliFireYT/Firedrop/releases/latest).
+1. Open the [latest release](https://github.com/FireArmyOfficial/Firedrop/releases/latest).
 2. Download the APK asset provided with that release.
 3. Open the downloaded APK on your Android device.
 4. If Android asks, allow your browser or file manager to install apps from that source.
@@ -79,8 +79,8 @@ Only install packages published in this repository's official **Releases** secti
 
 Each published version has its own release page with its version information and change notes.
 
-- [**Get the latest version**](https://github.com/AliFireYT/Firedrop/releases/latest)
-- [Browse every release](https://github.com/AliFireYT/Firedrop/releases)
+- [**Get the latest version**](https://github.com/FireArmyOfficial/Firedrop/releases/latest)
+- [Browse every release](https://github.com/FireArmyOfficial/Firedrop/releases)
 
 Read the release notes before updating, especially when installing a major version.
 
@@ -90,8 +90,8 @@ Found a problem or have an idea? Use the right channel so it can be reviewed.
 
 | Need | Where to go |
 |:--|:--|
-| Report a bug | [Create a bug report](https://github.com/AliFireYT/Firedrop/issues/new?template=bug_report.yml) |
-| Suggest a feature | [Request a feature](https://github.com/AliFireYT/Firedrop/issues/new?template=feature_request.yml) |
+| Report a bug | [Create a bug report](https://github.com/FireArmyOfficial/Firedrop/issues/new?template=bug_report.yml) |
+| Suggest a feature | [Request a feature](https://github.com/FireArmyOfficial/Firedrop/issues/new?template=feature_request.yml) |
 | User support | [Support guide](SUPPORT.md) |
 | Report a security issue | [Security policy](SECURITY.md) |
 

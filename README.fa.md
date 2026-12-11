@@ -11,11 +11,11 @@
   &nbsp;·&nbsp;
   <a href="README.fa.md"><strong>پارسی</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/AliFireYT/Firedrop/releases">همه نسخه‌ها</a>
+  <a href="https://github.com/FireArmyOfficial/Firedrop/releases">همه نسخه‌ها</a>
 </p>
 
 <p>
-  <a href="https://github.com/AliFireYT/Firedrop/releases/latest">
+  <a href="https://github.com/FireArmyOfficial/Firedrop/releases/latest">
     <img src="https://img.shields.io/badge/دریافت%20فایردراپ-نسخه%20اندروید-ff6a1a?style=for-the-badge&logo=android&logoColor=white" alt="دریافت فایردراپ برای اندروید">
   </a>
 </p>
@@ -42,7 +42,7 @@
 
 برای دریافت آخرین نسخه منتشرشده اندروید، از صفحه رسمی انتشار استفاده کن.
 
-<a href="https://github.com/AliFireYT/Firedrop/releases/latest">
+<a href="https://github.com/FireArmyOfficial/Firedrop/releases/latest">
   <img src="https://img.shields.io/badge/دریافت-آخرین%20نسخه%20APK-ff6a1a?style=for-the-badge&logo=github&logoColor=white" alt="دانلود آخرین نسخه APK">
 </a>
 
@@ -65,7 +65,7 @@
 <details open>
 <summary><strong>نصب روی اندروید</strong></summary>
 
-۱. وارد [صفحه آخرین نسخه](https://github.com/AliFireYT/Firedrop/releases/latest) شو.
+۱. وارد [صفحه آخرین نسخه](https://github.com/FireArmyOfficial/Firedrop/releases/latest) شو.
 
 ۲. فایل APK همان نسخه را دریافت کن.
 
@@ -83,8 +83,8 @@
 
 هر نسخه منتشرشده صفحه مخصوص خود را دارد که اطلاعات نسخه و تغییرات آن در آن قرار می‌گیرد.
 
-- [**دریافت آخرین نسخه**](https://github.com/AliFireYT/Firedrop/releases/latest)
-- [مشاهده همه نسخه‌ها](https://github.com/AliFireYT/Firedrop/releases)
+- [**دریافت آخرین نسخه**](https://github.com/FireArmyOfficial/Firedrop/releases/latest)
+- [مشاهده همه نسخه‌ها](https://github.com/FireArmyOfficial/Firedrop/releases)
 
 پیش از به‌روزرسانی، توضیحات نسخه جدید را بخوان؛ به‌خصوص هنگام نصب نسخه‌های اصلی.
 
@@ -94,8 +94,8 @@
 
 | موضوع | مسیر |
 |:--|:--|
-| گزارش مشکل | [ثبت گزارش باگ](https://github.com/AliFireYT/Firedrop/issues/new?template=bug_report.yml) |
-| پیشنهاد قابلیت | [درخواست قابلیت جدید](https://github.com/AliFireYT/Firedrop/issues/new?template=feature_request.yml) |
+| گزارش مشکل | [ثبت گزارش باگ](https://github.com/FireArmyOfficial/Firedrop/issues/new?template=bug_report.yml) |
+| پیشنهاد قابلیت | [درخواست قابلیت جدید](https://github.com/FireArmyOfficial/Firedrop/issues/new?template=feature_request.yml) |
 | راهنمای کاربران | [راهنمای پشتیبانی](SUPPORT.md) |
 | گزارش مشکل امنیتی | [سیاست امنیتی](SECURITY.md) |
 
