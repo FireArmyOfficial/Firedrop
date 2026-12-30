@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Project Banner">
+</p>
 <div align="center">
 
 # 🔥 Firedrop
