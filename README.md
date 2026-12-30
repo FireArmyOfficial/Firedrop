@@ -1,7 +1,7 @@
 <p align="center">
   <img
-    src="assets/banner.png"
-    width="115%"
+    src="assets/banner.svg"
+    width="100%"
     alt="FireArmy Banner"
     style="border-radius: 20px;"
   >
