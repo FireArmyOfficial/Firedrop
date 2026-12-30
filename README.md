@@ -3,7 +3,7 @@
     src="assets/banner.png"
     width="115%"
     alt="FireArmy Banner"
-    style="border-radius: 12px;"
+    style="border-radius: 20px;"
   >
 </p>
 <div align="center">
