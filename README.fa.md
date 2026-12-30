@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="assets/banner.png"
+    src="assets/banner.svg"
     width="100%"
     alt="FireArmy Banner"
     style="border-radius: 12px;"
