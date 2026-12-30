@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="assets/banner.png"
+    width="100%"
+    alt="FireArmy Banner"
+    style="border-radius: 12px;"
+  >
+</p>
 <div align="center">
 
 # 🔥 فایردراپ | Firedrop
